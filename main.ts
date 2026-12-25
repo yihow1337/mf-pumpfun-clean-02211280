@@ -39,9 +39,9 @@ const P = {
   stakeSol: 0.2, // SOL per position
   buySlipBps: 2000, // slippage allowance on buys (sells always go out wide open)
   stopLoss: 0.18, // hard stop: exit if value falls this far below cost
-  trail: 0.28, // trailing stop from peak value, once armed
-  trailArm: 0.4, // arm the trail once value reaches cost*(1+trailArm) (protect fading runners)
-  maxHold: 3000, // time stop, slots (~a migration has time to happen)
+  trail: 0.22, // trailing stop from peak value, once armed (bank faders before they round-trip)
+  trailArm: 0.3, // arm protection once a ride is up ~30% (grade-local favours early protection)
+  maxHold: 3000, // time stop, slots (a migration has time to happen)
   maxMain: 5, // ride positions open at once
   maxExposureSol: 1.2, // cap on total cost across open positions (drawdown guard)
   // guardrail pacing fallback: reach at least this many round-tripped coins, scaled by elapsed time.
